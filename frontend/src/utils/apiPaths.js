@@ -1,10 +1,10 @@
 const BASE_URL =
-  `${import.meta.env.VITE_API_BASE_URL}/api` || "http://localhost:9000/api";
+  `${import.meta.env.VITE_API_BASE_URL}/api` || "http://localhost:9001/api";
 
 export const API_PATHS = {
   AUTH: {
     LOGIN: `${BASE_URL}/auth/login`,
-    SIGNUP: `${BASE_URL}/auth/signup`,
+    SIGNUP: `${BASE_URL}/auth/register`,
   },
   SESSION: {
     CREATE: `${BASE_URL}/sessions/create`,
